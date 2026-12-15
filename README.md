@@ -1,4 +1,4 @@
-# Morphological Classification of Galaxies in HST and JWST Images Using Classical DIP
+# Morphological Classification of Galaxies in JWST and HST Images Using Classical DIP
 
 **ECE 501: Digital Image Processing Course Project**  
 **Team:** Pixel Pioneers  
